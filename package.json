@@ -1,7 +1,15 @@
 {
   "name": "calculator-app",
   "version": "1.0.0",
-  "description": "Calculator application",
+  "description": "Calculator App",
+  "homepage": "https://github.com/milosmarojevic/Calculator-App#readme",
+  "bugs": {
+    "url": "https://github.com/milosmarojevic/Calculator-App/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/milosmarojevic/Calculator-App.git"
+  },
   "license": "ISC",
   "author": "Milos Marojevic",
   "type": "commonjs",
