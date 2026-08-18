@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Milos|Calculator App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <link href="index.css" rel="stylesheet" />
+    <script type="module" src="index.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="results collapsed">
+        <p class="equation hidden"></p>
+        <p class="result hidden"></p>
+      </div>
+      <div class="buttons-area">
+        <div
+          class="controller-button button"
+          data-action="AC"
+          data-color="#3ca183">
+          AC
+        </div>
+        <div
+          class="controller-button button"
+          data-action="( )"
+          data-color="#3ca183">
+          ( )
+        </div>
+        <div
+          class="controller-button button"
+          data-action="%"
+          data-color="#3ca183">
+          %
+        </div>
+        <div
+          class="controller-button button-operation button"
+          data-action="/"
+          data-color="#f25a5a">
+          /
+        </div>
+        <div class="numeric-button button" data-value="7">7</div>
+        <div class="numeric-button button" data-value="8">8</div>
+        <div class="numeric-button button" data-value="9">9</div>
+        <div
+          class="controller-button button-operation button"
+          data-action="*"
+          data-color="#f25a5a">
+          *
+        </div>
+        <div class="numeric-button button" data-value="4">4</div>
+        <div class="numeric-button button" data-value="5">5</div>
+        <div class="numeric-button button" data-value="6">6</div>
+        <div
+          class="controller-button button-operation button"
+          data-action="-"
+          data-color="#f25a5a">
+          -
+        </div>
+        <div class="numeric-button button" data-value="1">1</div>
+        <div class="numeric-button button" data-value="2">2</div>
+        <div class="numeric-button button" data-value="3">3</div>
+        <div
+          class="controller-button button-operation button"
+          data-action="+"
+          data-color="#f25a5a">
+          +
+        </div>
+        <div
+          class="controller-button button"
+          data-action="<"
+          data-color="#3ca183">
+          <
+        </div>
+        <div class="numeric-button button" data-value="0">0</div>
+        <div class="dot-button button" data-action=".">.</div>
+        <div
+          class="button-solution button"
+          data-action="="
+          data-color="#f25a5a">
+          =
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Montserrat", sans-serif;
+  font-size: 62.5%;
+}
+
+/* VARIABLES */
+:root {
+  --color-container: #24292c;
+  --color-numeric-part: #31363a;
+  --color-button-hover: #282e31;
+  --color-button-operation: #f25a5a;
+  --color-button-controller: #56d6b0;
+  --color-font-primary: #e9ecef;
+}
+
+/* APP */
+.container {
+  background-color: var(--color-container);
+  width: 38rem;
+  height: 60rem;
+  margin: 5rem auto;
+  border-radius: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.buttons-area {
+  background-color: var(--color-numeric-part);
+  height: 65%;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  border-radius: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  justify-items: center;
+  align-items: center;
+  padding: 1rem;
+  font-size: 3.5rem;
+  color: var(--color-font-primary);
+  font-weight: 600;
+}
+
+.button {
+  background-color: var(--color-container);
+  width: 6rem;
+  height: 6rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: var(--color-button-hover);
+}
+
+.controller-button {
+  color: var(--color-button-controller);
+}
+
+.button-operation {
+  color: var(--color-button-operation);
+}
+
+.button-solution {
+  color: var(--color-button-operation);
+}
+
+.results {
+  color: var(--color-font-primary);
+  font-weight: 600;
+  position: absolute;
+  right: 1rem;
+  top: 11rem;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  align-items: flex-end;
+
+  width: 95%;
+}
+
+.equation {
+  text-align: right;
+  font-size: 1.75rem;
+  font-weight: 400;
+  width: 100%;
+  overflow-x: scroll;
+}
+
+.equation::-webkit-scrollbar {
+  display: none;
+}
+
+.result {
+  text-align: right;
+  font-size: 5rem;
+  overflow-x: scroll;
+  width: 100%;
+}
+
+.result::-webkit-scrollbar {
+  display: none;
+}
+
+.collapsed {
+  top: 16rem;
+}
+
+.hidden {
+  display: none;
+}
